@@ -1,0 +1,18 @@
+[package]
+name = "ara881"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 881 Caça ao Tesouro — pistas, mapas e equipes, local em Rust, sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara881"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara881"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
