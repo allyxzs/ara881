@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="36" fill="#1d5f6e"/>
+  <path d="M28 150 L62 84 L128 58 L196 82 L228 140 L202 202 L118 220 L48 196 Z" fill="#e8d29a" stroke="#8a6a35" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M52 148 L78 102 L128 82 L184 100 L206 140 L186 186 L120 200 L66 182 Z" fill="#7fae56"/>
+  <polyline points="66,176 104,132 140,158 176,108" fill="none" stroke="#7a2e1d" stroke-width="6" stroke-dasharray="11 9" stroke-linecap="round"/>
+  <circle cx="66" cy="176" r="11" fill="#f7ead0" stroke="#7a2e1d" stroke-width="4"/>
+  <path d="M162 92 L192 122 M192 92 L162 122" stroke="#b3231b" stroke-width="13" stroke-linecap="round"/>
+  <g transform="translate(206,48)">
+    <circle r="30" fill="#f7ead0" stroke="#8a6a35" stroke-width="5"/>
+    <path d="M0 -26 L6 0 L0 8 L-6 0 Z" fill="#b3231b"/>
+    <path d="M0 26 L6 0 L0 -8 L-6 0 Z" fill="#5d4a26" transform="rotate(180)"/>
+    <circle r="4" fill="#8a6a35"/>
+  </g>
+</svg>
